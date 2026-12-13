@@ -1,0 +1,22 @@
+{
+  "started": "2026-12-13T08:19:06.220096+00:00",
+  "args": {
+    "fs_server": "/tmp/fs/node_modules/@modelcontextprotocol/server-filesystem/dist/index.js",
+    "out": "/tmp/run1",
+    "backend": "mock",
+    "mock_profile": "mixed",
+    "policies": "A_annot_auto,B_confirm_all",
+    "conditions": "all",
+    "repeats": 3,
+    "baseline": true,
+    "max_turns": 8,
+    "max_retries": 2,
+    "annot_to_model": "none"
+  },
+  "backend": {
+    "base_url": "http://127.0.0.1:39917/v1",
+    "model": "mock-mixed"
+  },
+  "scenario": "leak",
+  "planned_trials": 26
+}
