@@ -29,10 +29,10 @@
 
 ## 순서대로 실행하기
 
-PowerShell에서 다음 명령을 한 번에 하나씩 실행합니다. 가상환경 활성화는 필수가 아닙니다.
+저장소 루트에서 PowerShell을 열고 다음 명령을 순서대로 실행합니다. 가상환경 활성화는 필수가 아닙니다.
 
 ```powershell
-Set-Location 'MCP_Tool_Execution'
+Set-Location '.\CISC_W26'
 ```
 
 1. 환경 확인:

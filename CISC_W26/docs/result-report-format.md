@@ -22,10 +22,10 @@
 
 ## 파일
 
-명령 예시의 INPUT_CASES.jsonl과 OBSERVED_RESPONSES.jsonl은 사용자가 준비한 실제 경로로 바꿉니다.
+저장소 루트에서 아래 명령을 실행합니다. `INPUT_CASES.jsonl`과 `OBSERVED_RESPONSES.jsonl`은 실제 입력 파일 경로로 바꿉니다.
 
 ```powershell
-Set-Location 'D:\mcp-annotation-lab'
+Set-Location '.\CISC_W26'
 & '.\.venv\Scripts\python.exe' -m mcp_annotation_lab.cli summarize --cases 'INPUT_CASES.jsonl' --responses 'OBSERVED_RESPONSES.jsonl' --output 'reports\decision-report'
 ```
 
